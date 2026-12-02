@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/pauldick/Library/CloudStorage/Box-Box/classes/CSE116-Fall26/PaulClassCode/cse116-FA26-sectionB/src/week15",
+      "program": "/Users/pauldick/Library/CloudStorage/Box-Box/classes/CSE116-Fall26/PaulClassCode/cse116-FA26-sectionB/src/week15/build/Debug/outDebug"
+    }
+  ]
+}
